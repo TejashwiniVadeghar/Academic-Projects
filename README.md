@@ -1,4 +1,4 @@
-# My-Projects
+# Academic Projects
 ## B.Tech Projects:
 ## Image Caption Generator - Open Lab Project
 (Feb 2020 – Jun 2020) 
